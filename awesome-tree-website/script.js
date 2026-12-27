@@ -90,18 +90,18 @@ tree.addEventListener("click", function (event) {
 
 form.addEventListener("submit", function (event) {
     event.preventDefault();
-    const picture = form.querySelector("input[name='gift']:checked").ariaValueMax;
+    const picture = form.querySelector("input[name='gift']:checked").value;
 
     notebook.push({
-        name: nameInput.ariaValueMax.trim(),
-        message: messageInput.ariaValueMax.trim(),
+        name: nameInput.value.trim(),
+        message: messageInput.value.trim(),
         picture: picture,
         x: tapX,
         y: tapY
     });
 
     messageInput.value = "";
-    writeBox.closest();
+    writeBox.close();
 });
 
 formCancel.addEventListener("click", function () { 

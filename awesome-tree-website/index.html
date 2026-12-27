@@ -51,33 +51,43 @@
                         <img src="gift4.png" alt="Gift 4">
                     </label>
                 </div>
-
-                <label for="nameInput">your name</label>
-                <input id="nameInput" type="text" maxlength="30" required>
-
-                <label for="messageInput">your message</label>
-                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
-
-                <p class="note">
-                    everyone who visits this page can read your message :]
+                
+                <p>
+                    <label for="nameInput">your name: </label>
+                    <input id="nameInput" type="text" maxlength="30" required>
                 </p>
 
-                <button type="submit">
-                    hang your gift on the tree!
-                </button>
+                <p>
+                    <label for="messageInput">your message: </label>
+                </p>
+                <p>
+                    <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+                </p>
+                
+                <p class="note">
+                    everyone can read your message btw...
+                </p>
 
-                <button type="button" id="formCancel" class="outline">
-                    cancel ]:
-                </button>
+                <p>
+                    <button type="submit" id="formSubmit">
+                        hang your gift on the tree!
+                    </button>
+                </p>
+
+                <p>
+                    <button type="button" id="formCancel" class="outline">
+                        cancel ):
+                    </button>
+                </p>
 
             </form>
         </dialog>
 
         <dialog id="readBox">
-            <img id="readGift" alt="" width="80">
+            <img id="readGift" alt="" width="160">
             <p id="readMessage"></p>
             <p id="readName" class="note"></p>
-            <button id="closeButton" class="outline"></button>
+            <button id="closeButton" class="outline">close</button>
         </dialog>
 
         <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
