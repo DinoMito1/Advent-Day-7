@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: pixelFont;
+    src: url(augiepixelfont.ttf);
+}
+
+h1 {
+    color: white;
+    font-size: 75px;
+    font-weight: normal;
+    margin-bottom: 0px;
+    line-height: 0.5;
+}
+
+body {
+    margin-top: 0px;
+    background: rgb(9, 52, 42);
+    font-family: pixelFont;
+    font-weight: normal;
+    font-size: min(45px);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+    line-height: 0.1;
+}
+
+button {
+    
+    font-family: pixelFont;
+    font-weight: normal;
+    font-size: min(45px);
+    border-radius: 30px;
+    background: rgb(255, 38, 38);
+    color: rgb(111, 2, 2);
+
+    border: 9px solid rgb(255, 183, 0);
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 3px;
+    padding-bottom: 2px;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+    /* margin-top: 0px; */
+}
+
+#treeImg {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+#tree.placing {
+    outline: 4px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
